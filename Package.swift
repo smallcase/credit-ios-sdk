@@ -8,8 +8,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Loans",
-            url: "https://github.com/smallcase/credit-ios-sdk/releases/download/7.6.1/Loans.xcframework.zip",
-            checksum: "360c5121d6397ef4942e196fc28ec6f574810f4345632e77557ab150caacd95c"
+            url: "https://github.com/smallcase/credit-ios-sdk/releases/download/7.7.0/Loans.xcframework.zip",
+            checksum: "c523e9d11467851bfa758913d58ceee77ac89feb13a52c655f2627323af5e236"
         ),
     ]
 )
